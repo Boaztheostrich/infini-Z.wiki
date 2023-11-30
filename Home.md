@@ -13,6 +13,7 @@ Here's how you can build your own infini-z
 - end switch
 - bearings (608 skateboard bearings)
 - LME8UU Linear Bearings x4
+- hot end is from an ender 3 and if you want it cheap you could covert an ender 3 
 
 This parts list will change as the project progresses and more details will be added in the future
 
