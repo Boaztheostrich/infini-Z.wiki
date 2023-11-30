@@ -12,6 +12,7 @@ Here's how you can build your own infini-z
 - some bolts
 - end switch
 - bearings (608 skateboard bearings)
+- LME8UU Linear Bearings x4
 
 This parts list will change as the project progresses and more details will be added in the future
 
