@@ -5,7 +5,7 @@ Here's how you can build your own infini-z
 
 - Motors(NEMA 17)
 - A belt
-- Four rods
+- Four rods 400mm
 - a motherboard
 - a power supply
 - some ptfe tube
