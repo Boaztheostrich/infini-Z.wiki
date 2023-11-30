@@ -11,6 +11,7 @@ Here's how you can build your own infini-z
 - some ptfe tube
 - some bolts
 - end switch
+- 608 skateboard bearings 
 
 This parts list will change as the project progresses and more details will be added in the future
 
