@@ -3,17 +3,7 @@ Here's how you can build your own infini-z
 
 ## Parts
 
-- Motors(NEMA 17)
-- A belt
-- Four rods 400mm
-- a motherboard
-- a power supply
-- some ptfe tube
-- some bolts
-- end switch
-- bearings (608 skateboard bearings)
-- LME8UU Linear Bearings x4
-- hot end is from an ender 3 and if you want it cheap you could covert an ender 3 
+Non-printed parts can be found on this [Google Sheet](https://docs.google.com/spreadsheets/d/1Vd80SX14-qx72ak7NC_jT0wCSIyyFi4HcBiPW1vFNDE/edit?usp=sharing)
 
 This parts list will change as the project progresses and more details will be added in the future
 
