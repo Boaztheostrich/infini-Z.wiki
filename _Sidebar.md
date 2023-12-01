@@ -1,6 +1,6 @@
 ## Directory
 **Parts List**
-[Parts List (In Depth)](https://github.com/Boaztheostrich/infini-Z/wiki/In%E2%80%90depth-Parts-List)
+- [Parts List (In Depth)](https://github.com/Boaztheostrich/infini-Z/wiki/In%E2%80%90depth-Parts-List)
 ---
 **Related Ideas**
 - [Metal Electrolysis](https://github.com/Boaztheostrich/infini-Z/wiki/metal-electrolysis-printing-ft.-sunshine)
