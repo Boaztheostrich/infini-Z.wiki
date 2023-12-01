@@ -17,7 +17,8 @@ Employs a conductive build plate to connect the conductive parts, ensuring a uni
 
 More indepth explanation below
 
-*targeted electro plating*
+
+targeted electro plating
 The 3D printer employs targeted
 electroplating to achieve a precise and uniform copper coating on the printed object. This precision is facilitated by the strategic movement of a retractable copper tube, aligning with specific points on the print that require copper deposition. The copper sulfate electrolyte is pumped through this tube using a peristaltic pump, ensuring controlled and localized electroplating. This dynamic process enhances accuracy and allows for intricate patterns.
 
