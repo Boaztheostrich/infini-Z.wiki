@@ -25,8 +25,8 @@ For community members interested in contributing to the project you can:
 2. Test new designs
 
    Give feedback and make modifications to the current designs, the goal is to have a fully print in place printer so anything that normally 
-   is part of the printer will need to be replaced. E.G. Linear rods will have to be replaced, you can see how smooth you can get linear 
-   rods.
+   is part of the printer will need to be replaced by a printed part. E.G. Linear rods will have to be replaced, you can see how smooth you 
+   can get 3D printed linear rods.
 
 3. Help build out the wiki
    
