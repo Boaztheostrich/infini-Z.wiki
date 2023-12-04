@@ -14,4 +14,4 @@ The V0 STL files are available [here](https://github.com/Boaztheostrich/infini-Z
 If you don't have access to a 3D printer you can ask in the [Discord server](https://discord.com/invite/WQZk5RwDKC) and some community members may be willing to ship parts
 
 ---
-Notes: V0 refers to the initial release of the files put out by Sunshine
+Note: V0 refers to the initial release of the files put out by Sunshine
