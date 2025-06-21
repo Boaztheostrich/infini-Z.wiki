@@ -6,11 +6,13 @@ The Wiki still has a very long way to go. If you can contribute in any way, plea
 
 ## What is an Infini-Z?
 
-The Infini-Z printer is a publicly developed project whose end goal is to replicate larger versions of itself so it can be packed in a small size, then exponentially expand to create whatever is necessary.
+The Infini-Z printer is a publicly and open sourced developed project whose end goal is to replicate larger versions of itself so it can be packed in a small size, then exponentially expand to create whatever is necessary.
+
+It was originally designed by SunShine. His video on it can be found [here on YouTube](https://www.youtube.com/watch?v=Ek_7tBOCcAI).
 
 ### Versions
 
-V0: The first prototype of the printer. Essentially a normal 3D printer that can, in theory, print its own Z-axis (vertical) supports such that it can grow infinitely tall.
+V0: The first prototype of the printer. Essentially a normal 3D printer that can, in theory, print its own Z-axis (vertical) supports such that it can grow infinitely tall. It has no standard software set.
 
 ## How Can I Help?
 
