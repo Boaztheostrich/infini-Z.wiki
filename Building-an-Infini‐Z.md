@@ -25,5 +25,9 @@ Most builders have had success using the default settings their printer uses for
 
 As the community builds more printers, assembly steps will be added and modified below.
 
+## Software
+
+Currently, there is no single software package available to use. Those who are building the printer are encouraged to either design their own, or find software that other community members have developed.
+
 ——
 Note: V0 refers to the initial release of the files put out by Sunshine. This guide is for V0.
